@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/11 11:05",
+  "updated_at": "2026/12/11 12:05",
   "unit": "張",
   "stocks": [
     {
@@ -10,51 +10,51 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 4568,
-          "sell": 4236,
-          "net": 332
+          "buy": 4929,
+          "sell": 4720,
+          "net": 209
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 3137,
-          "sell": 1475,
-          "net": 1662
+          "buy": 3440,
+          "sell": 1996,
+          "net": 1444
         },
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 1639,
-          "sell": 1820,
-          "net": -181
+          "buy": 1756,
+          "sell": 1930,
+          "net": -174
         },
         {
           "rank": 4,
           "name": "永豐金",
-          "buy": 1301,
-          "sell": 1393,
-          "net": -92
+          "buy": 1404,
+          "sell": 1567,
+          "net": -163
         },
         {
           "rank": 5,
           "name": "國泰綜合",
-          "buy": 1222,
-          "sell": 1212,
-          "net": 10
+          "buy": 1351,
+          "sell": 1316,
+          "net": 35
         },
         {
           "rank": 6,
           "name": "台新",
-          "buy": 1048,
-          "sell": 1296,
-          "net": -248
+          "buy": 1153,
+          "sell": 1378,
+          "net": -225
         },
         {
           "rank": 7,
           "name": "國票",
-          "buy": 487,
-          "sell": 1340,
-          "net": -853
+          "buy": 520,
+          "sell": 1379,
+          "net": -859
         },
         {
           "rank": 8,
@@ -66,19 +66,19 @@
         {
           "rank": 9,
           "name": "華南永昌",
-          "buy": 597,
-          "sell": 843,
-          "net": -246
+          "buy": 655,
+          "sell": 883,
+          "net": -228
         },
         {
           "rank": 10,
           "name": "群益",
-          "buy": 724,
-          "sell": 533,
-          "net": 191
+          "buy": 833,
+          "sell": 584,
+          "net": 249
         }
       ],
-      "total_net": 595
+      "total_net": 308
     },
     {
       "rank": 2,
@@ -88,75 +88,75 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 6610,
-          "sell": 6234,
-          "net": 376
+          "buy": 7242,
+          "sell": 6744,
+          "net": 498
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 2117,
-          "sell": 2659,
-          "net": -542
+          "buy": 2322,
+          "sell": 3121,
+          "net": -799
         },
         {
           "rank": 3,
           "name": "國泰綜合",
-          "buy": 1641,
-          "sell": 1326,
-          "net": 315
+          "buy": 1871,
+          "sell": 1536,
+          "net": 335
         },
         {
           "rank": 4,
           "name": "富邦",
-          "buy": 1200,
-          "sell": 1455,
-          "net": -255
+          "buy": 1370,
+          "sell": 1618,
+          "net": -248
         },
         {
           "rank": 5,
           "name": "永豐金",
-          "buy": 1057,
-          "sell": 1132,
-          "net": -75
+          "buy": 1193,
+          "sell": 1280,
+          "net": -87
         },
         {
           "rank": 6,
-          "name": "群益",
-          "buy": 927,
-          "sell": 1224,
-          "net": -297
+          "name": "台新",
+          "buy": 1294,
+          "sell": 1121,
+          "net": 173
         },
         {
           "rank": 7,
-          "name": "台新",
-          "buy": 1128,
-          "sell": 1010,
-          "net": 118
+          "name": "群益",
+          "buy": 1085,
+          "sell": 1303,
+          "net": -218
         },
         {
           "rank": 8,
           "name": "華南永昌",
-          "buy": 626,
-          "sell": 466,
-          "net": 160
+          "buy": 671,
+          "sell": 599,
+          "net": 72
         },
         {
           "rank": 9,
           "name": "兆豐",
-          "buy": 520,
-          "sell": 529,
-          "net": -9
+          "buy": 588,
+          "sell": 600,
+          "net": -12
         },
         {
           "rank": 10,
           "name": "統一",
-          "buy": 340,
-          "sell": 611,
-          "net": -271
+          "buy": 456,
+          "sell": 707,
+          "net": -251
         }
       ],
-      "total_net": -480
+      "total_net": -537
     },
     {
       "rank": 3,
@@ -166,75 +166,75 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 3216,
-          "sell": 3345,
-          "net": -129
+          "buy": 3818,
+          "sell": 4154,
+          "net": -336
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 1064,
-          "sell": 2296,
-          "net": -1232
+          "buy": 1130,
+          "sell": 2741,
+          "net": -1611
         },
         {
           "rank": 3,
-          "name": "富邦",
-          "buy": 958,
-          "sell": 863,
-          "net": 95
+          "name": "摩根士丹利",
+          "buy": 1340,
+          "sell": 881,
+          "net": 459
         },
         {
           "rank": 4,
-          "name": "統一",
-          "buy": 256,
-          "sell": 1271,
-          "net": -1015
+          "name": "國票",
+          "buy": 1813,
+          "sell": 239,
+          "net": 1574
         },
         {
           "rank": 5,
-          "name": "摩根士丹利",
-          "buy": 962,
-          "sell": 561,
-          "net": 401
+          "name": "富邦",
+          "buy": 1053,
+          "sell": 919,
+          "net": 134
         },
         {
           "rank": 6,
-          "name": "國票",
-          "buy": 1171,
-          "sell": 234,
-          "net": 937
+          "name": "統一",
+          "buy": 299,
+          "sell": 1289,
+          "net": -990
         },
         {
           "rank": 7,
           "name": "美商高盛亞",
-          "buy": 489,
-          "sell": 835,
-          "net": -346
+          "buy": 490,
+          "sell": 1092,
+          "net": -602
         },
         {
           "rank": 8,
           "name": "群益",
-          "buy": 436,
-          "sell": 701,
-          "net": -265
+          "buy": 501,
+          "sell": 1009,
+          "net": -508
         },
         {
           "rank": 9,
-          "name": "國泰綜合",
-          "buy": 669,
-          "sell": 453,
-          "net": 216
+          "name": "華南永昌",
+          "buy": 799,
+          "sell": 562,
+          "net": 237
         },
         {
           "rank": 10,
-          "name": "台新",
-          "buy": 595,
-          "sell": 519,
-          "net": 76
+          "name": "國泰綜合",
+          "buy": 776,
+          "sell": 521,
+          "net": 255
         }
       ],
-      "total_net": -1262
+      "total_net": -1388
     },
     {
       "rank": 4,
@@ -244,75 +244,75 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 2926,
-          "sell": 2967,
-          "net": -41
+          "buy": 3329,
+          "sell": 3275,
+          "net": 54
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 932,
-          "sell": 935,
-          "net": -3
+          "buy": 1024,
+          "sell": 1072,
+          "net": -48
         },
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 682,
-          "sell": 989,
-          "net": -307
+          "buy": 777,
+          "sell": 1153,
+          "net": -376
         },
         {
           "rank": 4,
           "name": "群益",
-          "buy": 660,
-          "sell": 547,
-          "net": 113
+          "buy": 727,
+          "sell": 604,
+          "net": 123
         },
         {
           "rank": 5,
-          "name": "台新",
-          "buy": 499,
-          "sell": 638,
-          "net": -139
+          "name": "國泰綜合",
+          "buy": 675,
+          "sell": 614,
+          "net": 61
         },
         {
           "rank": 6,
-          "name": "國泰綜合",
-          "buy": 565,
-          "sell": 513,
-          "net": 52
+          "name": "台新",
+          "buy": 560,
+          "sell": 713,
+          "net": -153
         },
         {
           "rank": 7,
-          "name": "永豐金",
-          "buy": 527,
-          "sell": 526,
-          "net": 1
+          "name": "美商高盛亞",
+          "buy": 741,
+          "sell": 444,
+          "net": 297
         },
         {
           "rank": 8,
-          "name": "美商高盛亞",
-          "buy": 668,
-          "sell": 369,
-          "net": 299
+          "name": "永豐金",
+          "buy": 587,
+          "sell": 597,
+          "net": -10
         },
         {
           "rank": 9,
           "name": "星洲瑞銀",
-          "buy": 263,
-          "sell": 611,
-          "net": -348
+          "buy": 321,
+          "sell": 664,
+          "net": -343
         },
         {
           "rank": 10,
           "name": "國票",
-          "buy": 721,
-          "sell": 95,
-          "net": 626
+          "buy": 728,
+          "sell": 204,
+          "net": 524
         }
       ],
-      "total_net": 253
+      "total_net": 129
     },
     {
       "rank": 5,
@@ -322,122 +322,200 @@
         {
           "rank": 1,
           "name": "凱基",
-          "buy": 1504,
-          "sell": 3736,
-          "net": -2232
+          "buy": 2065,
+          "sell": 3885,
+          "net": -1820
         },
         {
           "rank": 2,
-          "name": "永豐金",
-          "buy": 2026,
-          "sell": 775,
-          "net": 1251
+          "name": "元大",
+          "buy": 1607,
+          "sell": 1322,
+          "net": 285
         },
         {
           "rank": 3,
-          "name": "元大",
-          "buy": 1568,
-          "sell": 1000,
-          "net": 568
+          "name": "永豐金",
+          "buy": 2038,
+          "sell": 833,
+          "net": 1205
         },
         {
           "rank": 4,
           "name": "富邦",
-          "buy": 824,
-          "sell": 930,
-          "net": -106
+          "buy": 858,
+          "sell": 994,
+          "net": -136
         },
         {
           "rank": 5,
-          "name": "摩根士丹利",
-          "buy": 423,
-          "sell": 937,
-          "net": -514
+          "name": "台新",
+          "buy": 690,
+          "sell": 778,
+          "net": -88
         },
         {
           "rank": 6,
-          "name": "台新",
-          "buy": 345,
-          "sell": 685,
-          "net": -340
+          "name": "摩根士丹利",
+          "buy": 432,
+          "sell": 963,
+          "net": -531
         },
         {
           "rank": 7,
           "name": "國泰綜合",
-          "buy": 543,
-          "sell": 246,
-          "net": 297
+          "buy": 561,
+          "sell": 365,
+          "net": 196
         },
         {
           "rank": 8,
           "name": "華南永昌",
-          "buy": 323,
-          "sell": 433,
-          "net": -110
+          "buy": 334,
+          "sell": 445,
+          "net": -111
         },
         {
           "rank": 9,
           "name": "摩根大通",
-          "buy": 277,
-          "sell": 450,
-          "net": -173
+          "buy": 284,
+          "sell": 464,
+          "net": -180
         },
         {
           "rank": 10,
           "name": "群益",
-          "buy": 363,
-          "sell": 261,
-          "net": 102
+          "buy": 382,
+          "sell": 355,
+          "net": 27
         }
       ],
-      "total_net": -1257
+      "total_net": -1153
     },
     {
       "rank": 6,
+      "name": "世紀*",
+      "code": "5314",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 2332,
+          "sell": 2410,
+          "net": -78
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 839,
+          "sell": 1452,
+          "net": -613
+        },
+        {
+          "rank": 3,
+          "name": "富邦",
+          "buy": 1032,
+          "sell": 836,
+          "net": 196
+        },
+        {
+          "rank": 4,
+          "name": "美商高盛亞",
+          "buy": 811,
+          "sell": 944,
+          "net": -133
+        },
+        {
+          "rank": 5,
+          "name": "台新",
+          "buy": 739,
+          "sell": 612,
+          "net": 127
+        },
+        {
+          "rank": 6,
+          "name": "群益",
+          "buy": 666,
+          "sell": 643,
+          "net": 23
+        },
+        {
+          "rank": 7,
+          "name": "國泰綜合",
+          "buy": 632,
+          "sell": 461,
+          "net": 171
+        },
+        {
+          "rank": 8,
+          "name": "永豐金",
+          "buy": 468,
+          "sell": 543,
+          "net": -75
+        },
+        {
+          "rank": 9,
+          "name": "摩根大通",
+          "buy": 414,
+          "sell": 381,
+          "net": 33
+        },
+        {
+          "rank": 10,
+          "name": "第一金證券",
+          "buy": 293,
+          "sell": 410,
+          "net": -117
+        }
+      ],
+      "total_net": -466
+    },
+    {
+      "rank": 7,
       "name": "晉泰",
       "code": "6221",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 2582,
-          "sell": 3034,
-          "net": -452
+          "buy": 2644,
+          "sell": 3047,
+          "net": -403
         },
         {
           "rank": 2,
           "name": "凱基",
           "buy": 2063,
-          "sell": 1620,
-          "net": 443
+          "sell": 1625,
+          "net": 438
         },
         {
           "rank": 3,
           "name": "富邦",
           "buy": 770,
-          "sell": 871,
-          "net": -101
+          "sell": 876,
+          "net": -106
         },
         {
           "rank": 4,
           "name": "群益",
           "buy": 666,
-          "sell": 510,
-          "net": 156
+          "sell": 521,
+          "net": 145
         },
         {
           "rank": 5,
           "name": "新光",
           "buy": 644,
-          "sell": 379,
-          "net": 265
+          "sell": 384,
+          "net": 260
         },
         {
           "rank": 6,
           "name": "永豐金",
           "buy": 405,
-          "sell": 511,
-          "net": -106
+          "sell": 514,
+          "net": -109
         },
         {
           "rank": 7,
@@ -449,9 +527,9 @@
         {
           "rank": 8,
           "name": "華南永昌",
-          "buy": 370,
-          "sell": 441,
-          "net": -71
+          "buy": 388,
+          "sell": 442,
+          "net": -54
         },
         {
           "rank": 9,
@@ -464,89 +542,11 @@
           "rank": 10,
           "name": "統一",
           "buy": 251,
-          "sell": 304,
-          "net": -53
+          "sell": 306,
+          "net": -55
         }
       ],
-      "total_net": -89
-    },
-    {
-      "rank": 7,
-      "name": "世紀*",
-      "code": "5314",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 2037,
-          "sell": 2068,
-          "net": -31
-        },
-        {
-          "rank": 2,
-          "name": "凱基",
-          "buy": 678,
-          "sell": 1393,
-          "net": -715
-        },
-        {
-          "rank": 3,
-          "name": "美商高盛亞",
-          "buy": 755,
-          "sell": 842,
-          "net": -87
-        },
-        {
-          "rank": 4,
-          "name": "富邦",
-          "buy": 813,
-          "sell": 723,
-          "net": 90
-        },
-        {
-          "rank": 5,
-          "name": "台新",
-          "buy": 655,
-          "sell": 489,
-          "net": 166
-        },
-        {
-          "rank": 6,
-          "name": "群益",
-          "buy": 469,
-          "sell": 568,
-          "net": -99
-        },
-        {
-          "rank": 7,
-          "name": "國泰綜合",
-          "buy": 576,
-          "sell": 301,
-          "net": 275
-        },
-        {
-          "rank": 8,
-          "name": "摩根大通",
-          "buy": 414,
-          "sell": 339,
-          "net": 75
-        },
-        {
-          "rank": 9,
-          "name": "永豐金",
-          "buy": 381,
-          "sell": 370,
-          "net": 11
-        },
-        {
-          "rank": 10,
-          "name": "第一金證券",
-          "buy": 282,
-          "sell": 395,
-          "net": -113
-        }
-      ],
-      "total_net": -428
+      "total_net": -54
     },
     {
       "rank": 8,
@@ -556,186 +556,342 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 2207,
-          "sell": 2391,
-          "net": -184
+          "buy": 2552,
+          "sell": 2716,
+          "net": -164
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 753,
-          "sell": 1098,
-          "net": -345
+          "buy": 844,
+          "sell": 1316,
+          "net": -472
         },
         {
           "rank": 3,
           "name": "國泰綜合",
-          "buy": 658,
-          "sell": 653,
-          "net": 5
+          "buy": 791,
+          "sell": 715,
+          "net": 76
         },
         {
           "rank": 4,
-          "name": "永豐金",
-          "buy": 498,
-          "sell": 553,
-          "net": -55
+          "name": "台新",
+          "buy": 553,
+          "sell": 632,
+          "net": -79
         },
         {
           "rank": 5,
-          "name": "台新",
-          "buy": 463,
-          "sell": 556,
-          "net": -93
+          "name": "富邦",
+          "buy": 616,
+          "sell": 555,
+          "net": 61
         },
         {
           "rank": 6,
-          "name": "美商高盛亞",
-          "buy": 870,
-          "sell": 143,
-          "net": 727
+          "name": "永豐金",
+          "buy": 557,
+          "sell": 585,
+          "net": -28
         },
         {
           "rank": 7,
-          "name": "富邦",
-          "buy": 500,
-          "sell": 491,
-          "net": 9
+          "name": "美商高盛亞",
+          "buy": 875,
+          "sell": 192,
+          "net": 683
         },
         {
           "rank": 8,
           "name": "群益",
-          "buy": 369,
-          "sell": 400,
-          "net": -31
+          "buy": 419,
+          "sell": 472,
+          "net": -53
         },
         {
           "rank": 9,
           "name": "統一",
-          "buy": 166,
-          "sell": 327,
-          "net": -161
+          "buy": 228,
+          "sell": 388,
+          "net": -160
         },
         {
           "rank": 10,
           "name": "華南永昌",
-          "buy": 194,
-          "sell": 289,
-          "net": -95
+          "buy": 295,
+          "sell": 311,
+          "net": -16
         }
       ],
-      "total_net": -223
+      "total_net": -152
     },
     {
       "rank": 9,
+      "name": "德宏",
+      "code": "5475",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 2058,
+          "sell": 2440,
+          "net": -382
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 1085,
+          "sell": 1390,
+          "net": -305
+        },
+        {
+          "rank": 3,
+          "name": "群益",
+          "buy": 984,
+          "sell": 539,
+          "net": 445
+        },
+        {
+          "rank": 4,
+          "name": "台新",
+          "buy": 621,
+          "sell": 622,
+          "net": -1
+        },
+        {
+          "rank": 5,
+          "name": "富邦",
+          "buy": 515,
+          "sell": 716,
+          "net": -201
+        },
+        {
+          "rank": 6,
+          "name": "國泰綜合",
+          "buy": 594,
+          "sell": 545,
+          "net": 49
+        },
+        {
+          "rank": 7,
+          "name": "永豐金",
+          "buy": 491,
+          "sell": 535,
+          "net": -44
+        },
+        {
+          "rank": 8,
+          "name": "華南永昌",
+          "buy": 293,
+          "sell": 511,
+          "net": -218
+        },
+        {
+          "rank": 9,
+          "name": "摩根士丹利",
+          "buy": 380,
+          "sell": 351,
+          "net": 29
+        },
+        {
+          "rank": 10,
+          "name": "統一",
+          "buy": 330,
+          "sell": 289,
+          "net": 41
+        }
+      ],
+      "total_net": -587
+    },
+    {
+      "rank": 10,
       "name": "仁大資訊",
       "code": "7767",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 2331,
-          "sell": 2231,
-          "net": 100
+          "buy": 2754,
+          "sell": 2603,
+          "net": 151
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 679,
-          "sell": 757,
-          "net": -78
+          "buy": 779,
+          "sell": 877,
+          "net": -98
         },
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 607,
-          "sell": 579,
-          "net": 28
+          "buy": 722,
+          "sell": 683,
+          "net": 39
         },
         {
           "rank": 4,
-          "name": "永豐金",
-          "buy": 436,
-          "sell": 552,
-          "net": -116
+          "name": "群益",
+          "buy": 534,
+          "sell": 580,
+          "net": -46
         },
         {
           "rank": 5,
-          "name": "群益",
-          "buy": 453,
-          "sell": 519,
-          "net": -66
+          "name": "永豐金",
+          "buy": 491,
+          "sell": 613,
+          "net": -122
         },
         {
           "rank": 6,
           "name": "國泰綜合",
-          "buy": 432,
-          "sell": 302,
-          "net": 130
+          "buy": 520,
+          "sell": 392,
+          "net": 128
         },
         {
           "rank": 7,
           "name": "台新",
-          "buy": 382,
-          "sell": 289,
-          "net": 93
+          "buy": 474,
+          "sell": 372,
+          "net": 102
         },
         {
           "rank": 8,
           "name": "華南永昌",
-          "buy": 313,
-          "sell": 248,
-          "net": 65
+          "buy": 353,
+          "sell": 316,
+          "net": 37
         },
         {
           "rank": 9,
           "name": "新光",
-          "buy": 289,
-          "sell": 209,
-          "net": 80
+          "buy": 386,
+          "sell": 273,
+          "net": 113
         },
         {
           "rank": 10,
           "name": "玉山證券",
-          "buy": 200,
-          "sell": 236,
-          "net": -36
+          "buy": 274,
+          "sell": 293,
+          "net": -19
         }
       ],
-      "total_net": 200
+      "total_net": 285
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "name": "元太",
+      "code": "8069",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 1702,
+          "sell": 1601,
+          "net": 101
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 1003,
+          "sell": 663,
+          "net": 340
+        },
+        {
+          "rank": 3,
+          "name": "美商高盛亞",
+          "buy": 826,
+          "sell": 789,
+          "net": 37
+        },
+        {
+          "rank": 4,
+          "name": "摩根大通",
+          "buy": 1212,
+          "sell": 401,
+          "net": 811
+        },
+        {
+          "rank": 5,
+          "name": "兆豐",
+          "buy": 112,
+          "sell": 1436,
+          "net": -1324
+        },
+        {
+          "rank": 6,
+          "name": "摩根士丹利",
+          "buy": 527,
+          "sell": 529,
+          "net": -2
+        },
+        {
+          "rank": 7,
+          "name": "星洲瑞銀",
+          "buy": 557,
+          "sell": 486,
+          "net": 71
+        },
+        {
+          "rank": 8,
+          "name": "永豐金",
+          "buy": 432,
+          "sell": 330,
+          "net": 102
+        },
+        {
+          "rank": 9,
+          "name": "富邦",
+          "buy": 372,
+          "sell": 344,
+          "net": 28
+        },
+        {
+          "rank": 10,
+          "name": "國泰綜合",
+          "buy": 218,
+          "sell": 378,
+          "net": -160
+        }
+      ],
+      "total_net": 4
+    },
+    {
+      "rank": 12,
       "name": "合晶",
       "code": "6182",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 1832,
-          "sell": 1060,
-          "net": 772
+          "buy": 2021,
+          "sell": 1065,
+          "net": 956
         },
         {
           "rank": 2,
-          "name": "凱基",
-          "buy": 634,
-          "sell": 1377,
-          "net": -743
+          "name": "富邦",
+          "buy": 733,
+          "sell": 1400,
+          "net": -667
         },
         {
           "rank": 3,
-          "name": "富邦",
-          "buy": 682,
-          "sell": 750,
-          "net": -68
+          "name": "凱基",
+          "buy": 684,
+          "sell": 1383,
+          "net": -699
         },
         {
           "rank": 4,
           "name": "摩根士丹利",
-          "buy": 74,
+          "buy": 82,
           "sell": 1197,
-          "net": -1123
+          "net": -1115
         },
         {
           "rank": 5,
@@ -747,30 +903,30 @@
         {
           "rank": 6,
           "name": "台新",
-          "buy": 547,
-          "sell": 213,
-          "net": 334
+          "buy": 586,
+          "sell": 219,
+          "net": 367
         },
         {
           "rank": 7,
           "name": "群益",
-          "buy": 464,
+          "buy": 480,
           "sell": 250,
-          "net": 214
+          "net": 230
         },
         {
           "rank": 8,
           "name": "永豐金",
-          "buy": 397,
+          "buy": 440,
           "sell": 283,
-          "net": 114
+          "net": 157
         },
         {
           "rank": 9,
           "name": "國泰綜合",
-          "buy": 470,
-          "sell": 178,
-          "net": 292
+          "buy": 523,
+          "sell": 181,
+          "net": 342
         },
         {
           "rank": 10,
@@ -780,241 +936,85 @@
           "net": -217
         }
       ],
-      "total_net": -1085
+      "total_net": -1306
     },
     {
-      "rank": 11,
-      "name": "元太",
-      "code": "8069",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 1423,
-          "sell": 1187,
-          "net": 236
-        },
-        {
-          "rank": 2,
-          "name": "兆豐",
-          "buy": 107,
-          "sell": 1401,
-          "net": -1294
-        },
-        {
-          "rank": 3,
-          "name": "凱基",
-          "buy": 841,
-          "sell": 518,
-          "net": 323
-        },
-        {
-          "rank": 4,
-          "name": "美商高盛亞",
-          "buy": 582,
-          "sell": 740,
-          "net": -158
-        },
-        {
-          "rank": 5,
-          "name": "摩根大通",
-          "buy": 955,
-          "sell": 337,
-          "net": 618
-        },
-        {
-          "rank": 6,
-          "name": "星洲瑞銀",
-          "buy": 548,
-          "sell": 471,
-          "net": 77
-        },
-        {
-          "rank": 7,
-          "name": "摩根士丹利",
-          "buy": 474,
-          "sell": 417,
-          "net": 57
-        },
-        {
-          "rank": 8,
-          "name": "永豐金",
-          "buy": 382,
-          "sell": 202,
-          "net": 180
-        },
-        {
-          "rank": 9,
-          "name": "富邦",
-          "buy": 288,
-          "sell": 219,
-          "net": 69
-        },
-        {
-          "rank": 10,
-          "name": "國泰綜合",
-          "buy": 209,
-          "sell": 272,
-          "net": -63
-        }
-      ],
-      "total_net": 45
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "name": "其陽",
       "code": "3564",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 1895,
-          "sell": 1466,
-          "net": 429
+          "buy": 2169,
+          "sell": 1797,
+          "net": 372
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 706,
-          "sell": 673,
-          "net": 33
+          "buy": 849,
+          "sell": 741,
+          "net": 108
         },
         {
           "rank": 3,
-          "name": "富邦",
-          "buy": 468,
-          "sell": 365,
-          "net": 103
+          "name": "台新",
+          "buy": 562,
+          "sell": 479,
+          "net": 83
         },
         {
           "rank": 4,
-          "name": "台新",
-          "buy": 454,
-          "sell": 377,
-          "net": 77
+          "name": "富邦",
+          "buy": 547,
+          "sell": 454,
+          "net": 93
         },
         {
           "rank": 5,
           "name": "群益",
-          "buy": 294,
-          "sell": 485,
-          "net": -191
+          "buy": 361,
+          "sell": 632,
+          "net": -271
         },
         {
           "rank": 6,
           "name": "國泰綜合",
-          "buy": 428,
-          "sell": 318,
-          "net": 110
+          "buy": 562,
+          "sell": 424,
+          "net": 138
         },
         {
           "rank": 7,
           "name": "永豐金",
-          "buy": 340,
-          "sell": 279,
-          "net": 61
+          "buy": 405,
+          "sell": 337,
+          "net": 68
         },
         {
           "rank": 8,
-          "name": "摩根士丹利",
-          "buy": 67,
-          "sell": 444,
-          "net": -377
+          "name": "美商高盛亞",
+          "buy": 323,
+          "sell": 261,
+          "net": 62
         },
         {
           "rank": 9,
           "name": "新光",
-          "buy": 219,
-          "sell": 252,
-          "net": -33
+          "buy": 257,
+          "sell": 280,
+          "net": -23
         },
         {
           "rank": 10,
           "name": "華南永昌",
-          "buy": 289,
-          "sell": 182,
-          "net": 107
+          "buy": 331,
+          "sell": 205,
+          "net": 126
         }
       ],
-      "total_net": 319
-    },
-    {
-      "rank": 13,
-      "name": "欣銓",
-      "code": "3264",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 1134,
-          "sell": 1509,
-          "net": -375
-        },
-        {
-          "rank": 2,
-          "name": "摩根士丹利",
-          "buy": 643,
-          "sell": 573,
-          "net": 70
-        },
-        {
-          "rank": 3,
-          "name": "凱基",
-          "buy": 603,
-          "sell": 609,
-          "net": -6
-        },
-        {
-          "rank": 4,
-          "name": "富邦",
-          "buy": 411,
-          "sell": 503,
-          "net": -92
-        },
-        {
-          "rank": 5,
-          "name": "美商高盛亞",
-          "buy": 225,
-          "sell": 642,
-          "net": -417
-        },
-        {
-          "rank": 6,
-          "name": "摩根大通",
-          "buy": 485,
-          "sell": 39,
-          "net": 446
-        },
-        {
-          "rank": 7,
-          "name": "群益",
-          "buy": 258,
-          "sell": 151,
-          "net": 107
-        },
-        {
-          "rank": 8,
-          "name": "統一",
-          "buy": 102,
-          "sell": 306,
-          "net": -204
-        },
-        {
-          "rank": 9,
-          "name": "國泰綜合",
-          "buy": 150,
-          "sell": 195,
-          "net": -45
-        },
-        {
-          "rank": 10,
-          "name": "星洲瑞銀",
-          "buy": 189,
-          "sell": 142,
-          "net": 47
-        }
-      ],
-      "total_net": -469
+      "total_net": 756
     },
     {
       "rank": 14,
@@ -1024,153 +1024,153 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 1645,
-          "sell": 1342,
-          "net": 303
+          "buy": 1948,
+          "sell": 1702,
+          "net": 246
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 670,
-          "sell": 1031,
-          "net": -361
+          "buy": 839,
+          "sell": 1249,
+          "net": -410
         },
         {
           "rank": 3,
           "name": "國泰綜合",
-          "buy": 456,
-          "sell": 260,
-          "net": 196
+          "buy": 562,
+          "sell": 393,
+          "net": 169
         },
         {
           "rank": 4,
           "name": "富邦",
-          "buy": 332,
-          "sell": 362,
-          "net": -30
+          "buy": 465,
+          "sell": 452,
+          "net": 13
         },
         {
           "rank": 5,
           "name": "台新",
-          "buy": 256,
-          "sell": 298,
-          "net": -42
+          "buy": 376,
+          "sell": 391,
+          "net": -15
         },
         {
           "rank": 6,
           "name": "永豐金",
-          "buy": 233,
-          "sell": 275,
-          "net": -42
+          "buy": 357,
+          "sell": 319,
+          "net": 38
         },
         {
           "rank": 7,
-          "name": "群益",
-          "buy": 222,
-          "sell": 263,
-          "net": -41
+          "name": "美商高盛亞",
+          "buy": 212,
+          "sell": 398,
+          "net": -186
         },
         {
           "rank": 8,
-          "name": "美商高盛亞",
-          "buy": 138,
-          "sell": 322,
-          "net": -184
+          "name": "群益",
+          "buy": 285,
+          "sell": 313,
+          "net": -28
         },
         {
           "rank": 9,
-          "name": "星洲瑞銀",
-          "buy": 147,
-          "sell": 184,
-          "net": -37
+          "name": "華南永昌",
+          "buy": 205,
+          "sell": 171,
+          "net": 34
         },
         {
           "rank": 10,
-          "name": "華南永昌",
-          "buy": 164,
-          "sell": 124,
-          "net": 40
+          "name": "星洲瑞銀",
+          "buy": 165,
+          "sell": 210,
+          "net": -45
         }
       ],
-      "total_net": -198
+      "total_net": -184
     },
     {
       "rank": 15,
-      "name": "德宏",
-      "code": "5475",
+      "name": "欣銓",
+      "code": "3264",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 1149,
-          "sell": 1396,
-          "net": -247
+          "buy": 1244,
+          "sell": 1603,
+          "net": -359
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 765,
-          "sell": 870,
-          "net": -105
+          "buy": 643,
+          "sell": 655,
+          "net": -12
         },
         {
           "rank": 3,
-          "name": "台新",
-          "buy": 304,
-          "sell": 402,
-          "net": -98
+          "name": "摩根士丹利",
+          "buy": 651,
+          "sell": 601,
+          "net": 50
         },
         {
           "rank": 4,
-          "name": "群益",
-          "buy": 299,
-          "sell": 352,
-          "net": -53
+          "name": "富邦",
+          "buy": 454,
+          "sell": 532,
+          "net": -78
         },
         {
           "rank": 5,
-          "name": "國泰綜合",
-          "buy": 293,
-          "sell": 255,
-          "net": 38
+          "name": "美商高盛亞",
+          "buy": 274,
+          "sell": 670,
+          "net": -396
         },
         {
           "rank": 6,
-          "name": "摩根士丹利",
-          "buy": 380,
-          "sell": 132,
-          "net": 248
+          "name": "摩根大通",
+          "buy": 520,
+          "sell": 41,
+          "net": 479
         },
         {
           "rank": 7,
-          "name": "永豐金",
-          "buy": 176,
-          "sell": 262,
-          "net": -86
+          "name": "群益",
+          "buy": 268,
+          "sell": 164,
+          "net": 104
         },
         {
           "rank": 8,
-          "name": "華南永昌",
-          "buy": 108,
-          "sell": 323,
-          "net": -215
+          "name": "星洲瑞銀",
+          "buy": 209,
+          "sell": 220,
+          "net": -11
         },
         {
           "rank": 9,
-          "name": "富邦",
-          "buy": 185,
-          "sell": 218,
-          "net": -33
+          "name": "統一",
+          "buy": 111,
+          "sell": 309,
+          "net": -198
         },
         {
           "rank": 10,
-          "name": "兆豐",
-          "buy": 126,
-          "sell": 221,
-          "net": -95
+          "name": "國泰綜合",
+          "buy": 163,
+          "sell": 201,
+          "net": -38
         }
       ],
-      "total_net": -646
+      "total_net": -459
     },
     {
       "rank": 16,
@@ -1180,75 +1180,75 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 975,
-          "sell": 667,
-          "net": 308
+          "buy": 1298,
+          "sell": 1001,
+          "net": 297
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 491,
-          "sell": 566,
-          "net": -75
+          "buy": 664,
+          "sell": 752,
+          "net": -88
         },
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 301,
-          "sell": 226,
-          "net": 75
+          "buy": 487,
+          "sell": 378,
+          "net": 109
         },
         {
           "rank": 4,
           "name": "群益",
-          "buy": 226,
-          "sell": 246,
-          "net": -20
+          "buy": 341,
+          "sell": 349,
+          "net": -8
         },
         {
           "rank": 5,
           "name": "國泰綜合",
-          "buy": 240,
-          "sell": 207,
-          "net": 33
+          "buy": 334,
+          "sell": 320,
+          "net": 14
         },
         {
           "rank": 6,
-          "name": "美商高盛亞",
-          "buy": 83,
-          "sell": 289,
-          "net": -206
+          "name": "永豐金",
+          "buy": 327,
+          "sell": 235,
+          "net": 92
         },
         {
           "rank": 7,
-          "name": "永豐金",
-          "buy": 185,
-          "sell": 163,
-          "net": 22
+          "name": "摩根士丹利",
+          "buy": 80,
+          "sell": 352,
+          "net": -272
         },
         {
           "rank": 8,
-          "name": "摩根士丹利",
-          "buy": 74,
-          "sell": 273,
-          "net": -199
+          "name": "台新",
+          "buy": 243,
+          "sell": 179,
+          "net": 64
         },
         {
           "rank": 9,
-          "name": "華南永昌",
-          "buy": 106,
-          "sell": 168,
-          "net": -62
+          "name": "美商高盛亞",
+          "buy": 99,
+          "sell": 310,
+          "net": -211
         },
         {
           "rank": 10,
-          "name": "台新",
-          "buy": 151,
-          "sell": 102,
-          "net": 49
+          "name": "華南永昌",
+          "buy": 183,
+          "sell": 221,
+          "net": -38
         }
       ],
-      "total_net": -75
+      "total_net": -41
     },
     {
       "rank": 17,
@@ -1258,75 +1258,75 @@
         {
           "rank": 1,
           "name": "凱基",
-          "buy": 699,
-          "sell": 638,
-          "net": 61
+          "buy": 779,
+          "sell": 684,
+          "net": 95
         },
         {
           "rank": 2,
           "name": "元大",
-          "buy": 417,
-          "sell": 468,
-          "net": -51
+          "buy": 511,
+          "sell": 604,
+          "net": -93
         },
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 246,
-          "sell": 426,
-          "net": -180
+          "buy": 343,
+          "sell": 472,
+          "net": -129
         },
         {
           "rank": 4,
           "name": "美商高盛亞",
-          "buy": 360,
-          "sell": 128,
-          "net": 232
+          "buy": 375,
+          "sell": 196,
+          "net": 179
         },
         {
           "rank": 5,
           "name": "台新",
-          "buy": 191,
-          "sell": 216,
-          "net": -25
+          "buy": 216,
+          "sell": 263,
+          "net": -47
         },
         {
           "rank": 6,
           "name": "國泰綜合",
-          "buy": 184,
-          "sell": 143,
-          "net": 41
+          "buy": 239,
+          "sell": 170,
+          "net": 69
         },
         {
           "rank": 7,
-          "name": "華南永昌",
-          "buy": 120,
-          "sell": 163,
-          "net": -43
+          "name": "群益",
+          "buy": 160,
+          "sell": 178,
+          "net": -18
         },
         {
           "rank": 8,
-          "name": "群益",
-          "buy": 127,
-          "sell": 147,
-          "net": -20
+          "name": "永豐金",
+          "buy": 139,
+          "sell": 176,
+          "net": -37
         },
         {
           "rank": 9,
-          "name": "永豐金",
-          "buy": 110,
-          "sell": 145,
-          "net": -35
+          "name": "華南永昌",
+          "buy": 138,
+          "sell": 175,
+          "net": -37
         },
         {
           "rank": 10,
-          "name": "奔亞",
-          "buy": 224,
-          "sell": 1,
-          "net": 223
+          "name": "新光",
+          "buy": 121,
+          "sell": 130,
+          "net": -9
         }
       ],
-      "total_net": 203
+      "total_net": -27
     },
     {
       "rank": 18,
@@ -1336,193 +1336,583 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 652,
-          "sell": 635,
-          "net": 17
+          "buy": 829,
+          "sell": 740,
+          "net": 89
         },
         {
           "rank": 2,
           "name": "群益",
-          "buy": 448,
-          "sell": 300,
-          "net": 148
+          "buy": 490,
+          "sell": 349,
+          "net": 141
         },
         {
           "rank": 3,
-          "name": "凱基",
-          "buy": 318,
-          "sell": 351,
-          "net": -33
+          "name": "富邦",
+          "buy": 394,
+          "sell": 403,
+          "net": -9
         },
         {
           "rank": 4,
-          "name": "富邦",
-          "buy": 333,
-          "sell": 312,
-          "net": 21
+          "name": "凱基",
+          "buy": 383,
+          "sell": 395,
+          "net": -12
         },
         {
           "rank": 5,
           "name": "台新",
-          "buy": 248,
-          "sell": 194,
-          "net": 54
+          "buy": 325,
+          "sell": 238,
+          "net": 87
         },
         {
           "rank": 6,
-          "name": "統一",
-          "buy": 184,
-          "sell": 167,
-          "net": 17
+          "name": "兆豐",
+          "buy": 220,
+          "sell": 193,
+          "net": 27
         },
         {
           "rank": 7,
-          "name": "兆豐",
-          "buy": 168,
-          "sell": 142,
-          "net": 26
+          "name": "統一",
+          "buy": 203,
+          "sell": 204,
+          "net": -1
         },
         {
           "rank": 8,
-          "name": "永豐金",
-          "buy": 178,
-          "sell": 128,
-          "net": 50
+          "name": "華南永昌",
+          "buy": 133,
+          "sell": 211,
+          "net": -78
         },
         {
           "rank": 9,
-          "name": "華南永昌",
-          "buy": 128,
-          "sell": 155,
-          "net": -27
+          "name": "永豐金",
+          "buy": 191,
+          "sell": 152,
+          "net": 39
         },
         {
           "rank": 10,
           "name": "國泰綜合",
-          "buy": 54,
-          "sell": 217,
-          "net": -163
+          "buy": 71,
+          "sell": 250,
+          "net": -179
         }
       ],
-      "total_net": 110
+      "total_net": 104
     },
     {
       "rank": 19,
+      "name": "萬泰科",
+      "code": "6190",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 925,
+          "sell": 1906,
+          "net": -981
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 584,
+          "sell": 402,
+          "net": 182
+        },
+        {
+          "rank": 3,
+          "name": "台新",
+          "buy": 513,
+          "sell": 82,
+          "net": 431
+        },
+        {
+          "rank": 4,
+          "name": "富邦",
+          "buy": 317,
+          "sell": 132,
+          "net": 185
+        },
+        {
+          "rank": 5,
+          "name": "華南永昌",
+          "buy": 142,
+          "sell": 236,
+          "net": -94
+        },
+        {
+          "rank": 6,
+          "name": "摩根士丹利",
+          "buy": 30,
+          "sell": 317,
+          "net": -287
+        },
+        {
+          "rank": 7,
+          "name": "國泰綜合",
+          "buy": 130,
+          "sell": 155,
+          "net": -25
+        },
+        {
+          "rank": 8,
+          "name": "群益",
+          "buy": 168,
+          "sell": 92,
+          "net": 76
+        },
+        {
+          "rank": 9,
+          "name": "永豐金",
+          "buy": 118,
+          "sell": 133,
+          "net": -15
+        },
+        {
+          "rank": 10,
+          "name": "統一",
+          "buy": 94,
+          "sell": 104,
+          "net": -10
+        }
+      ],
+      "total_net": -538
+    },
+    {
+      "rank": 20,
+      "name": "金居",
+      "code": "8358",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 676,
+          "sell": 480,
+          "net": 196
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 268,
+          "sell": 398,
+          "net": -130
+        },
+        {
+          "rank": 3,
+          "name": "富邦",
+          "buy": 235,
+          "sell": 377,
+          "net": -142
+        },
+        {
+          "rank": 4,
+          "name": "美商高盛亞",
+          "buy": 187,
+          "sell": 355,
+          "net": -168
+        },
+        {
+          "rank": 5,
+          "name": "永豐金",
+          "buy": 229,
+          "sell": 293,
+          "net": -64
+        },
+        {
+          "rank": 6,
+          "name": "星洲瑞銀",
+          "buy": 276,
+          "sell": 217,
+          "net": 59
+        },
+        {
+          "rank": 7,
+          "name": "台新",
+          "buy": 216,
+          "sell": 262,
+          "net": -46
+        },
+        {
+          "rank": 8,
+          "name": "國票",
+          "buy": 75,
+          "sell": 278,
+          "net": -203
+        },
+        {
+          "rank": 9,
+          "name": "摩根大通",
+          "buy": 107,
+          "sell": 243,
+          "net": -136
+        },
+        {
+          "rank": 10,
+          "name": "摩根士丹利",
+          "buy": 87,
+          "sell": 252,
+          "net": -165
+        }
+      ],
+      "total_net": -799
+    },
+    {
+      "rank": 21,
       "name": "鈺創",
       "code": "5351",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 906,
-          "sell": 598,
-          "net": 308
+          "buy": 975,
+          "sell": 679,
+          "net": 296
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 261,
-          "sell": 483,
-          "net": -222
+          "buy": 282,
+          "sell": 539,
+          "net": -257
         },
         {
           "rank": 3,
           "name": "摩根士丹利",
-          "buy": 290,
-          "sell": 377,
-          "net": -87
+          "buy": 364,
+          "sell": 428,
+          "net": -64
         },
         {
           "rank": 4,
           "name": "富邦",
-          "buy": 284,
-          "sell": 199,
-          "net": 85
+          "buy": 318,
+          "sell": 227,
+          "net": 91
         },
         {
           "rank": 5,
           "name": "群益",
-          "buy": 225,
-          "sell": 203,
-          "net": 22
+          "buy": 237,
+          "sell": 217,
+          "net": 20
         },
         {
           "rank": 6,
           "name": "台新",
-          "buy": 194,
-          "sell": 159,
-          "net": 35
+          "buy": 235,
+          "sell": 182,
+          "net": 53
         },
         {
           "rank": 7,
           "name": "星洲瑞銀",
-          "buy": 172,
-          "sell": 147,
-          "net": 25
+          "buy": 194,
+          "sell": 192,
+          "net": 2
         },
         {
           "rank": 8,
           "name": "美商高盛亞",
-          "buy": 37,
-          "sell": 257,
-          "net": -220
+          "buy": 53,
+          "sell": 291,
+          "net": -238
         },
         {
           "rank": 9,
           "name": "永豐金",
-          "buy": 165,
-          "sell": 119,
-          "net": 46
+          "buy": 185,
+          "sell": 137,
+          "net": 48
         },
         {
           "rank": 10,
-          "name": "摩根大通",
-          "buy": 4,
-          "sell": 235,
-          "net": -231
+          "name": "華南永昌",
+          "buy": 206,
+          "sell": 60,
+          "net": 146
         }
       ],
-      "total_net": -239
+      "total_net": 97
     },
     {
-      "rank": 20,
+      "rank": 22,
+      "name": "世界",
+      "code": "5347",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 645,
+          "sell": 752,
+          "net": -107
+        },
+        {
+          "rank": 2,
+          "name": "美商高盛亞",
+          "buy": 444,
+          "sell": 642,
+          "net": -198
+        },
+        {
+          "rank": 3,
+          "name": "凱基",
+          "buy": 323,
+          "sell": 390,
+          "net": -67
+        },
+        {
+          "rank": 4,
+          "name": "摩根士丹利",
+          "buy": 115,
+          "sell": 522,
+          "net": -407
+        },
+        {
+          "rank": 5,
+          "name": "富邦",
+          "buy": 339,
+          "sell": 112,
+          "net": 227
+        },
+        {
+          "rank": 6,
+          "name": "花旗環球",
+          "buy": 313,
+          "sell": 21,
+          "net": 292
+        },
+        {
+          "rank": 7,
+          "name": "上海匯豐",
+          "buy": 208,
+          "sell": 102,
+          "net": 106
+        },
+        {
+          "rank": 8,
+          "name": "國泰綜合",
+          "buy": 153,
+          "sell": 154,
+          "net": -1
+        },
+        {
+          "rank": 9,
+          "name": "群益",
+          "buy": 111,
+          "sell": 136,
+          "net": -25
+        },
+        {
+          "rank": 10,
+          "name": "台新",
+          "buy": 131,
+          "sell": 103,
+          "net": 28
+        }
+      ],
+      "total_net": -152
+    },
+    {
+      "rank": 23,
+      "name": "浩鼎",
+      "code": "4174",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 587,
+          "sell": 582,
+          "net": 5
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 435,
+          "sell": 399,
+          "net": 36
+        },
+        {
+          "rank": 3,
+          "name": "華南永昌",
+          "buy": 379,
+          "sell": 225,
+          "net": 154
+        },
+        {
+          "rank": 4,
+          "name": "統一",
+          "buy": 356,
+          "sell": 200,
+          "net": 156
+        },
+        {
+          "rank": 5,
+          "name": "富邦",
+          "buy": 236,
+          "sell": 314,
+          "net": -78
+        },
+        {
+          "rank": 6,
+          "name": "美商高盛亞",
+          "buy": 23,
+          "sell": 443,
+          "net": -420
+        },
+        {
+          "rank": 7,
+          "name": "國泰綜合",
+          "buy": 234,
+          "sell": 170,
+          "net": 64
+        },
+        {
+          "rank": 8,
+          "name": "永豐金",
+          "buy": 188,
+          "sell": 214,
+          "net": -26
+        },
+        {
+          "rank": 9,
+          "name": "台新",
+          "buy": 168,
+          "sell": 212,
+          "net": -44
+        },
+        {
+          "rank": 10,
+          "name": "群益",
+          "buy": 188,
+          "sell": 181,
+          "net": 7
+        }
+      ],
+      "total_net": -146
+    },
+    {
+      "rank": 24,
+      "name": "協易機",
+      "code": "4533",
+      "brokers": [
+        {
+          "rank": 1,
+          "name": "元大",
+          "buy": 891,
+          "sell": 926,
+          "net": -35
+        },
+        {
+          "rank": 2,
+          "name": "凱基",
+          "buy": 241,
+          "sell": 410,
+          "net": -169
+        },
+        {
+          "rank": 3,
+          "name": "永豐金",
+          "buy": 314,
+          "sell": 285,
+          "net": 29
+        },
+        {
+          "rank": 4,
+          "name": "群益",
+          "buy": 230,
+          "sell": 247,
+          "net": -17
+        },
+        {
+          "rank": 5,
+          "name": "國泰綜合",
+          "buy": 144,
+          "sell": 310,
+          "net": -166
+        },
+        {
+          "rank": 6,
+          "name": "富邦",
+          "buy": 272,
+          "sell": 180,
+          "net": 92
+        },
+        {
+          "rank": 7,
+          "name": "華南永昌",
+          "buy": 160,
+          "sell": 191,
+          "net": -31
+        },
+        {
+          "rank": 8,
+          "name": "摩根士丹利",
+          "buy": 219,
+          "sell": 109,
+          "net": 110
+        },
+        {
+          "rank": 9,
+          "name": "星洲瑞銀",
+          "buy": 111,
+          "sell": 216,
+          "net": -105
+        },
+        {
+          "rank": 10,
+          "name": "台新",
+          "buy": 178,
+          "sell": 122,
+          "net": 56
+        }
+      ],
+      "total_net": -236
+    },
+    {
+      "rank": 25,
       "name": "元創精密",
       "code": "3685",
       "brokers": [
         {
           "rank": 1,
           "name": "凱基",
-          "buy": 1922,
-          "sell": 1646,
-          "net": 276
+          "buy": 1933,
+          "sell": 1648,
+          "net": 285
         },
         {
           "rank": 2,
           "name": "台新",
-          "buy": 1297,
+          "buy": 1299,
           "sell": 1350,
-          "net": -53
+          "net": -51
         },
         {
           "rank": 3,
           "name": "元大",
-          "buy": 27,
-          "sell": 152,
-          "net": -125
+          "buy": 43,
+          "sell": 160,
+          "net": -117
         },
         {
           "rank": 4,
           "name": "永豐金",
-          "buy": 32,
-          "sell": 89,
-          "net": -57
+          "buy": 33,
+          "sell": 119,
+          "net": -86
         },
         {
           "rank": 5,
           "name": "富邦",
-          "buy": 47,
-          "sell": 48,
-          "net": -1
+          "buy": 50,
+          "sell": 52,
+          "net": -2
         },
         {
           "rank": 6,
@@ -1534,9 +1924,9 @@
         {
           "rank": 7,
           "name": "國泰綜合",
-          "buy": 36,
-          "sell": 14,
-          "net": 22
+          "buy": 50,
+          "sell": 17,
+          "net": 33
         },
         {
           "rank": 8,
@@ -1547,344 +1937,32 @@
         },
         {
           "rank": 9,
+          "name": "新光",
+          "buy": 16,
+          "sell": 26,
+          "net": -10
+        },
+        {
+          "rank": 10,
           "name": "統一",
           "buy": 32,
           "sell": 9,
           "net": 23
-        },
-        {
-          "rank": 10,
-          "name": "新光",
-          "buy": 12,
-          "sell": 26,
-          "net": -14
         }
       ],
-      "total_net": -29
+      "total_net": -25
     },
     {
-      "rank": 21,
-      "name": "金居",
-      "code": "8358",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 596,
-          "sell": 423,
-          "net": 173
-        },
-        {
-          "rank": 2,
-          "name": "凱基",
-          "buy": 208,
-          "sell": 331,
-          "net": -123
-        },
-        {
-          "rank": 3,
-          "name": "星洲瑞銀",
-          "buy": 276,
-          "sell": 214,
-          "net": 62
-        },
-        {
-          "rank": 4,
-          "name": "富邦",
-          "buy": 190,
-          "sell": 299,
-          "net": -109
-        },
-        {
-          "rank": 5,
-          "name": "永豐金",
-          "buy": 216,
-          "sell": 265,
-          "net": -49
-        },
-        {
-          "rank": 6,
-          "name": "台新",
-          "buy": 203,
-          "sell": 228,
-          "net": -25
-        },
-        {
-          "rank": 7,
-          "name": "美商高盛亞",
-          "buy": 38,
-          "sell": 355,
-          "net": -317
-        },
-        {
-          "rank": 8,
-          "name": "摩根士丹利",
-          "buy": 86,
-          "sell": 239,
-          "net": -153
-        },
-        {
-          "rank": 9,
-          "name": "群益",
-          "buy": 181,
-          "sell": 122,
-          "net": 59
-        },
-        {
-          "rank": 10,
-          "name": "國票",
-          "buy": 69,
-          "sell": 233,
-          "net": -164
-        }
-      ],
-      "total_net": -646
-    },
-    {
-      "rank": 22,
-      "name": "協易機",
-      "code": "4533",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 778,
-          "sell": 815,
-          "net": -37
-        },
-        {
-          "rank": 2,
-          "name": "凱基",
-          "buy": 211,
-          "sell": 392,
-          "net": -181
-        },
-        {
-          "rank": 3,
-          "name": "永豐金",
-          "buy": 299,
-          "sell": 259,
-          "net": 40
-        },
-        {
-          "rank": 4,
-          "name": "群益",
-          "buy": 212,
-          "sell": 243,
-          "net": -31
-        },
-        {
-          "rank": 5,
-          "name": "富邦",
-          "buy": 246,
-          "sell": 162,
-          "net": 84
-        },
-        {
-          "rank": 6,
-          "name": "華南永昌",
-          "buy": 148,
-          "sell": 179,
-          "net": -31
-        },
-        {
-          "rank": 7,
-          "name": "國泰綜合",
-          "buy": 128,
-          "sell": 185,
-          "net": -57
-        },
-        {
-          "rank": 8,
-          "name": "台新",
-          "buy": 162,
-          "sell": 113,
-          "net": 49
-        },
-        {
-          "rank": 9,
-          "name": "星洲瑞銀",
-          "buy": 94,
-          "sell": 181,
-          "net": -87
-        },
-        {
-          "rank": 10,
-          "name": "摩根士丹利",
-          "buy": 169,
-          "sell": 105,
-          "net": 64
-        }
-      ],
-      "total_net": -187
-    },
-    {
-      "rank": 23,
-      "name": "浩鼎",
-      "code": "4174",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 563,
-          "sell": 516,
-          "net": 47
-        },
-        {
-          "rank": 2,
-          "name": "凱基",
-          "buy": 421,
-          "sell": 381,
-          "net": 40
-        },
-        {
-          "rank": 3,
-          "name": "富邦",
-          "buy": 233,
-          "sell": 273,
-          "net": -40
-        },
-        {
-          "rank": 4,
-          "name": "華南永昌",
-          "buy": 218,
-          "sell": 215,
-          "net": 3
-        },
-        {
-          "rank": 5,
-          "name": "統一",
-          "buy": 234,
-          "sell": 197,
-          "net": 37
-        },
-        {
-          "rank": 6,
-          "name": "國泰綜合",
-          "buy": 230,
-          "sell": 165,
-          "net": 65
-        },
-        {
-          "rank": 7,
-          "name": "永豐金",
-          "buy": 159,
-          "sell": 198,
-          "net": -39
-        },
-        {
-          "rank": 8,
-          "name": "台新",
-          "buy": 164,
-          "sell": 192,
-          "net": -28
-        },
-        {
-          "rank": 9,
-          "name": "摩根大通",
-          "buy": 277,
-          "sell": 71,
-          "net": 206
-        },
-        {
-          "rank": 10,
-          "name": "群益",
-          "buy": 101,
-          "sell": 173,
-          "net": -72
-        }
-      ],
-      "total_net": 219
-    },
-    {
-      "rank": 24,
-      "name": "世界",
-      "code": "5347",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 556,
-          "sell": 674,
-          "net": -118
-        },
-        {
-          "rank": 2,
-          "name": "美商高盛亞",
-          "buy": 335,
-          "sell": 573,
-          "net": -238
-        },
-        {
-          "rank": 3,
-          "name": "摩根士丹利",
-          "buy": 115,
-          "sell": 504,
-          "net": -389
-        },
-        {
-          "rank": 4,
-          "name": "凱基",
-          "buy": 271,
-          "sell": 292,
-          "net": -21
-        },
-        {
-          "rank": 5,
-          "name": "富邦",
-          "buy": 286,
-          "sell": 97,
-          "net": 189
-        },
-        {
-          "rank": 6,
-          "name": "花旗環球",
-          "buy": 270,
-          "sell": 21,
-          "net": 249
-        },
-        {
-          "rank": 7,
-          "name": "國泰綜合",
-          "buy": 144,
-          "sell": 145,
-          "net": -1
-        },
-        {
-          "rank": 8,
-          "name": "上海匯豐",
-          "buy": 173,
-          "sell": 72,
-          "net": 101
-        },
-        {
-          "rank": 9,
-          "name": "群益",
-          "buy": 109,
-          "sell": 122,
-          "net": -13
-        },
-        {
-          "rank": 10,
-          "name": "摩根大通",
-          "buy": 162,
-          "sell": 58,
-          "net": 104
-        }
-      ],
-      "total_net": -137
-    },
-    {
-      "rank": 25,
+      "rank": 26,
       "name": "台燿",
       "code": "6274",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 569,
-          "sell": 380,
-          "net": 189
+          "buy": 582,
+          "sell": 382,
+          "net": 200
         },
         {
           "rank": 2,
@@ -1896,217 +1974,139 @@
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 228,
+          "buy": 235,
           "sell": 368,
-          "net": -140
+          "net": -133
         },
         {
           "rank": 4,
-          "name": "台新",
-          "buy": 187,
-          "sell": 309,
-          "net": -122
+          "name": "永豐金",
+          "buy": 160,
+          "sell": 435,
+          "net": -275
         },
         {
           "rank": 5,
-          "name": "永豐金",
-          "buy": 156,
-          "sell": 300,
-          "net": -144
+          "name": "台新",
+          "buy": 193,
+          "sell": 310,
+          "net": -117
         },
         {
           "rank": 6,
           "name": "凱基",
-          "buy": 272,
+          "buy": 275,
           "sell": 135,
-          "net": 137
+          "net": 140
         },
         {
           "rank": 7,
           "name": "華南永昌",
-          "buy": 175,
+          "buy": 181,
           "sell": 131,
-          "net": 44
+          "net": 50
         },
         {
           "rank": 8,
           "name": "摩根士丹利",
-          "buy": 111,
-          "sell": 148,
-          "net": -37
-        },
-        {
-          "rank": 9,
-          "name": "群益",
-          "buy": 154,
-          "sell": 95,
-          "net": 59
-        },
-        {
-          "rank": 10,
-          "name": "國票",
-          "buy": 127,
-          "sell": 94,
-          "net": 33
-        }
-      ],
-      "total_net": -303
-    },
-    {
-      "rank": 26,
-      "name": "萬泰科",
-      "code": "6190",
-      "brokers": [
-        {
-          "rank": 1,
-          "name": "元大",
-          "buy": 821,
-          "sell": 1758,
-          "net": -937
-        },
-        {
-          "rank": 2,
-          "name": "富邦",
-          "buy": 292,
-          "sell": 96,
-          "net": 196
-        },
-        {
-          "rank": 3,
-          "name": "凱基",
-          "buy": 217,
-          "sell": 162,
-          "net": 55
-        },
-        {
-          "rank": 4,
-          "name": "華南永昌",
           "buy": 114,
-          "sell": 235,
-          "net": -121
-        },
-        {
-          "rank": 5,
-          "name": "台新",
-          "buy": 248,
-          "sell": 56,
-          "net": 192
-        },
-        {
-          "rank": 6,
-          "name": "群益",
-          "buy": 156,
-          "sell": 83,
-          "net": 73
-        },
-        {
-          "rank": 7,
-          "name": "國泰綜合",
-          "buy": 110,
-          "sell": 128,
-          "net": -18
-        },
-        {
-          "rank": 8,
-          "name": "永豐金",
-          "buy": 98,
-          "sell": 131,
-          "net": -33
+          "sell": 148,
+          "net": -34
         },
         {
           "rank": 9,
-          "name": "玉山證券",
-          "buy": 98,
-          "sell": 46,
-          "net": 52
+          "name": "群益",
+          "buy": 157,
+          "sell": 95,
+          "net": 62
         },
         {
           "rank": 10,
-          "name": "美商高盛亞",
-          "buy": 92,
-          "sell": 47,
-          "net": 45
+          "name": "國泰綜合",
+          "buy": 170,
+          "sell": 56,
+          "net": 114
         }
       ],
-      "total_net": -496
+      "total_net": -315
     },
     {
       "rank": 27,
-      "name": "彬台",
-      "code": "3379",
+      "name": "環球晶",
+      "code": "6488",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 762,
-          "sell": 555,
-          "net": 207
+          "buy": 817,
+          "sell": 1043,
+          "net": -226
         },
         {
           "rank": 2,
-          "name": "富邦",
-          "buy": 322,
-          "sell": 536,
-          "net": -214
+          "name": "凱基",
+          "buy": 451,
+          "sell": 460,
+          "net": -9
         },
         {
           "rank": 3,
-          "name": "凱基",
-          "buy": 232,
-          "sell": 321,
-          "net": -89
+          "name": "國泰綜合",
+          "buy": 255,
+          "sell": 207,
+          "net": 48
         },
         {
           "rank": 4,
-          "name": "華南永昌",
-          "buy": 115,
-          "sell": 195,
-          "net": -80
+          "name": "美商高盛亞",
+          "buy": 245,
+          "sell": 89,
+          "net": 156
         },
         {
           "rank": 5,
-          "name": "群益",
-          "buy": 88,
-          "sell": 182,
-          "net": -94
+          "name": "富邦",
+          "buy": 194,
+          "sell": 134,
+          "net": 60
         },
         {
           "rank": 6,
-          "name": "新光",
-          "buy": 177,
-          "sell": 78,
-          "net": 99
+          "name": "摩根士丹利",
+          "buy": 69,
+          "sell": 219,
+          "net": -150
         },
         {
           "rank": 7,
           "name": "永豐金",
-          "buy": 113,
-          "sell": 127,
-          "net": -14
+          "buy": 134,
+          "sell": 112,
+          "net": 22
         },
         {
           "rank": 8,
-          "name": "摩根士丹利",
-          "buy": 81,
-          "sell": 119,
-          "net": -38
+          "name": "群益",
+          "buy": 113,
+          "sell": 125,
+          "net": -12
         },
         {
           "rank": 9,
-          "name": "國泰綜合",
-          "buy": 104,
-          "sell": 90,
-          "net": 14
+          "name": "台新",
+          "buy": 112,
+          "sell": 93,
+          "net": 19
         },
         {
           "rank": 10,
-          "name": "台新",
-          "buy": 106,
-          "sell": 70,
-          "net": 36
+          "name": "星洲瑞銀",
+          "buy": 98,
+          "sell": 104,
+          "net": -6
         }
       ],
-      "total_net": -173
+      "total_net": -98
     },
     {
       "rank": 28,
@@ -2116,231 +2116,231 @@
         {
           "rank": 1,
           "name": "元大",
-          "buy": 735,
-          "sell": 431,
-          "net": 304
+          "buy": 784,
+          "sell": 496,
+          "net": 288
         },
         {
           "rank": 2,
           "name": "凱基",
-          "buy": 173,
-          "sell": 411,
-          "net": -238
+          "buy": 197,
+          "sell": 472,
+          "net": -275
         },
         {
           "rank": 3,
           "name": "富邦",
-          "buy": 190,
-          "sell": 275,
-          "net": -85
+          "buy": 224,
+          "sell": 286,
+          "net": -62
         },
         {
           "rank": 4,
           "name": "摩根士丹利",
-          "buy": 35,
-          "sell": 315,
+          "buy": 52,
+          "sell": 332,
           "net": -280
         },
         {
           "rank": 5,
           "name": "星洲瑞銀",
-          "buy": 169,
-          "sell": 168,
-          "net": 1
+          "buy": 184,
+          "sell": 190,
+          "net": -6
         },
         {
           "rank": 6,
-          "name": "美商高盛亞",
-          "buy": 102,
-          "sell": 155,
-          "net": -53
+          "name": "群益",
+          "buy": 170,
+          "sell": 108,
+          "net": 62
         },
         {
           "rank": 7,
-          "name": "群益",
-          "buy": 161,
-          "sell": 93,
-          "net": 68
+          "name": "美商高盛亞",
+          "buy": 122,
+          "sell": 155,
+          "net": -33
         },
         {
           "rank": 8,
           "name": "永豐金",
-          "buy": 138,
-          "sell": 89,
-          "net": 49
+          "buy": 143,
+          "sell": 111,
+          "net": 32
         },
         {
           "rank": 9,
-          "name": "統一",
-          "buy": 77,
-          "sell": 147,
-          "net": -70
+          "name": "摩根大通",
+          "buy": 138,
+          "sell": 107,
+          "net": 31
         },
         {
           "rank": 10,
-          "name": "摩根大通",
-          "buy": 138,
-          "sell": 86,
-          "net": 52
+          "name": "統一",
+          "buy": 88,
+          "sell": 149,
+          "net": -61
         }
       ],
-      "total_net": -252
+      "total_net": -304
     },
     {
       "rank": 29,
-      "name": "環球晶",
-      "code": "6488",
+      "name": "彬台",
+      "code": "3379",
       "brokers": [
         {
           "rank": 1,
           "name": "元大",
-          "buy": 636,
-          "sell": 622,
-          "net": 14
+          "buy": 803,
+          "sell": 591,
+          "net": 212
         },
         {
           "rank": 2,
-          "name": "凱基",
-          "buy": 364,
-          "sell": 431,
-          "net": -67
+          "name": "富邦",
+          "buy": 333,
+          "sell": 572,
+          "net": -239
         },
         {
           "rank": 3,
-          "name": "國泰綜合",
-          "buy": 211,
-          "sell": 193,
-          "net": 18
+          "name": "凱基",
+          "buy": 237,
+          "sell": 330,
+          "net": -93
         },
         {
           "rank": 4,
-          "name": "美商高盛亞",
-          "buy": 229,
-          "sell": 87,
-          "net": 142
+          "name": "華南永昌",
+          "buy": 123,
+          "sell": 195,
+          "net": -72
         },
         {
           "rank": 5,
-          "name": "富邦",
-          "buy": 169,
-          "sell": 129,
-          "net": 40
+          "name": "群益",
+          "buy": 97,
+          "sell": 182,
+          "net": -85
         },
         {
           "rank": 6,
-          "name": "摩根士丹利",
-          "buy": 38,
-          "sell": 207,
-          "net": -169
+          "name": "永豐金",
+          "buy": 138,
+          "sell": 130,
+          "net": 8
         },
         {
           "rank": 7,
-          "name": "永豐金",
-          "buy": 127,
-          "sell": 102,
-          "net": 25
+          "name": "新光",
+          "buy": 181,
+          "sell": 81,
+          "net": 100
         },
         {
           "rank": 8,
-          "name": "群益",
-          "buy": 91,
-          "sell": 118,
-          "net": -27
+          "name": "摩根士丹利",
+          "buy": 88,
+          "sell": 136,
+          "net": -48
         },
         {
           "rank": 9,
-          "name": "台新",
-          "buy": 96,
-          "sell": 86,
-          "net": 10
+          "name": "國泰綜合",
+          "buy": 123,
+          "sell": 99,
+          "net": 24
         },
         {
           "rank": 10,
-          "name": "星洲瑞銀",
-          "buy": 84,
-          "sell": 93,
-          "net": -9
+          "name": "美商高盛亞",
+          "buy": 99,
+          "sell": 87,
+          "net": 12
         }
       ],
-      "total_net": -23
+      "total_net": -181
     },
     {
       "rank": 30,
-      "name": "天品",
-      "code": "6199",
+      "name": "光洋科",
+      "code": "1785",
       "brokers": [
         {
           "rank": 1,
-          "name": "凱基",
-          "buy": 996,
-          "sell": 782,
-          "net": 214
+          "name": "元大",
+          "buy": 553,
+          "sell": 623,
+          "net": -70
         },
         {
           "rank": 2,
-          "name": "群益",
-          "buy": 449,
-          "sell": 466,
-          "net": -17
+          "name": "富邦",
+          "buy": 353,
+          "sell": 223,
+          "net": 130
         },
         {
           "rank": 3,
-          "name": "國票",
-          "buy": 375,
-          "sell": 305,
-          "net": 70
+          "name": "永豐金",
+          "buy": 381,
+          "sell": 145,
+          "net": 236
         },
         {
           "rank": 4,
-          "name": "兆豐",
-          "buy": 102,
-          "sell": 418,
-          "net": -316
+          "name": "凱基",
+          "buy": 146,
+          "sell": 333,
+          "net": -187
         },
         {
           "rank": 5,
           "name": "摩根士丹利",
-          "buy": 400,
-          "sell": 8,
-          "net": 392
+          "buy": 177,
+          "sell": 217,
+          "net": -40
         },
         {
           "rank": 6,
-          "name": "元大",
-          "buy": 127,
-          "sell": 59,
-          "net": 68
+          "name": "星洲瑞銀",
+          "buy": 35,
+          "sell": 237,
+          "net": -202
         },
         {
           "rank": 7,
-          "name": "美商高盛亞",
-          "buy": 0,
-          "sell": 146,
-          "net": -146
+          "name": "統一",
+          "buy": 172,
+          "sell": 85,
+          "net": 87
         },
         {
           "rank": 8,
-          "name": "星洲瑞銀",
-          "buy": 1,
-          "sell": 144,
-          "net": -143
+          "name": "台新",
+          "buy": 128,
+          "sell": 100,
+          "net": 28
         },
         {
           "rank": 9,
-          "name": "摩根大通",
-          "buy": 31,
-          "sell": 100,
-          "net": -69
+          "name": "新光",
+          "buy": 115,
+          "sell": 57,
+          "net": 58
         },
         {
           "rank": 10,
-          "name": "港商野村",
-          "buy": 58,
-          "sell": 0,
-          "net": 58
+          "name": "美商高盛亞",
+          "buy": 18,
+          "sell": 153,
+          "net": -135
         }
       ],
-      "total_net": 111
+      "total_net": -95
     }
   ]
 }
